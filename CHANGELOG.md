@@ -7,6 +7,38 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [unreleased]
 
+## [3.0.0] - 2026-12-18
+### Added & Improved
+- Added **On Repeat** ("Most played") homepage section for quick access to frequently listened songs, backed by `OnRepeatService` play-count tracking and mood filtering
+- Fixed blurry and broken artist images in onboarding and Home fallback avatars
+- Fixed artist profile loading for YouTube and name-based artist links
+- Added persistent playback queue and resume position across app restarts
+- Added playback speed control (0.5x–2.0x) in Now Playing
+- Optimized Account page
+- Connected native C++ 64-bit DSP audio engine to Android playback for real-time 5/10/15-band EQ
+- Added Preamp, Smart Auto-Headroom, Lookahead Limiter, and full EQ/AutoEq persistence
+- Upgraded AutoEq with true parametric curves, live preview, and fixed duplicate selection
+- Added Spatial Audio & 8D Orbit mode (Wide Stage, Concert Hall, 8D Orbit)
+- Added Lo-Fi Tape & Vinyl mode (Chill Vinyl, Cassette Tape, Bedroom Radio)
+- Fixed Headphone Comfort crossfeed balance, Tube Warmth clarity, and adaptive Loudness Normalization
+- Enabled equalizer for iOS and macOS
+- Added Cross-Device Handoff (Phone ↔ Desktop) over local Wi-Fi with mDNS discovery, Send/Pull transfer, local audio streaming, optional EQ/DSP sync, live Remote Control, Home idle Pull banner, QR Quick Pair, cross-device Play on Device / Play Next / Add to Queue, and Undo toast
+- Added AirDrop-style Handoff security protections: interactive approval prompts, cryptographic QR pairing tokens, same-account auto-trust, Ask Everyone / Trusted Only / Off visibility modes, and device Trust/Block management
+- Unified Cast and Handoff into a 2-tab device switcher sheet in Now Playing
+- Fixed protocol-relative YouTube artwork URLs and fallback loading for missing hq720/maxresdefault thumbnails
+- Added battery-optimal audio-reactive Now Playing Edge Visualizer powered by a lock-free C++ 4-band DSP analyzer (Android, iOS, and macOS), with album-palette color matching, 4 selectable edge styles (Wave Peaks, Aurora Silk, Spiky Pulse, Full Perimeter), and Settings toggle
+- Hardened Offline Mode end-to-end: fixed infinite skip loops on unplayable queue tracks, enabled imported local device music in Offline Mode, enforced local-first stream resolution, gated recommendations/prefetch/downloads when offline, and prevented UI desync on unavailable tracks
+- Upgraded `ConnectivityService` with Ethernet/VPN support, startup transport pre-check, captive-portal-safe reachability probing, `OfflineBanner` retry action, and central `ApiService` offline fast-fail
+- Protected auth sessions and library state against captive-portal/5xx refresh failures, added an offline library mutation outbox, cached playlist details and downloaded lyrics on disk, and switched download storage to portable relative paths with `songId`-scoped filenames
+- Fixed floating mini-player occlusion behind `OfflineHome`, paused Reels automatically when offline, added offline escape hatches on blocking maintenance/unauthenticated screens, and updated Now Playing's downloaded indicator to a crisp white checkmark circle with live progress ring
+- Improved persistent playback & mini-player UX: added interactive swipe-down-to-dismiss on `BottomPlayer` with spring snap-back, a Clear action in Up Next, two-tier session staleness TTL (12h position reset / 7d expiry), near-end progress clamping, `RestorePlaybackSessionSetting`, lifecycle state flush on pause/inactive, and offline/shuffle/last-track removal fixes
+- Revamped artist, album and playlist pages
+- Revamped Homepage (`HomePage`, `HomeController`, `HomeService`, `OfflineHome`): added pinned mood & language filter bar, differentiated section layouts (Speed Dial, Quick Picks, ranked Trending Charts, editorial Featured card, circular Artists, square Albums), loading skeletons & inline retry states, Stale-While-Revalidate (SWR) disk caching with TTL, bounded-parallel InnerTube fetching, mood request-token cancellation, `RepaintBoundary` ambient glow, route-gated startup modal coordinator, and a unified Offline Home hub
+- Opitimized voice search on the search page
+- Revamped Vaayu voice assistant
+- Replaced Reels with **Dhunik Pulse**: taste-seeded discovery (`OnRepeat`, `Liked`, `Recently Played`, top artists & primary language), chorus hook-window looping, live C++ DSP beat-reactive visualizer & 8D/Lo-Fi preview, kinetic synced lyrics, Blind Spin mode, seamless timestamp handoff, and iOS `AVFoundation` loopback stream relay fixes
+- Revamped **Song Party** (Lobby, Room, Queue, Chat, and Add Songs) with album-art dynamic theming, Liked/Recent track suggestions, deterministic queue ordering, active room recovery & rejoin, live reactions, and party playback safeguards
+
 ## [2.5.6] - 2026-11-27
 ### Added & Improved
 - Fixed app update issue on macOS app

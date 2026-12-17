@@ -1,19 +1,19 @@
 {
-  "latestVersion": "2.5.6",
-  "downloadUrl": "https://github.com/mgarg123/dhunik-releases/raw/main/releases/dhunik-v2.5.6.apk",
-  "changelog": "### Added & Improved\n- Fixed app update issue on macOS app\n- Fixed login issue on macOS app\n- Enhanced user onboarding page\n- Enhanced Library page\n- Added automatic grouping by artist across Library, Liked Songs, and Local Music\n- Enhanced listening stats page and enabled syncing to cloud",
+  "latestVersion": "3.0.0",
+  "downloadUrl": "https://github.com/mgarg123/dhunik-releases/raw/main/releases/dhunik-v3.0.0.apk",
+  "changelog": "### Added & Improved\n- Added **On Repeat** (\"Most played\") homepage section for quick access to frequently listened songs, backed by `OnRepeatService` play-count tracking and mood filtering\n- Fixed blurry and broken artist images in onboarding and Home fallback avatars\n- Fixed artist profile loading for YouTube and name-based artist links\n- Added persistent playback queue and resume position across app restarts\n- Added playback speed control (0.5x\u20132.0x) in Now Playing\n- Optimized Account page\n- Connected native C++ 64-bit DSP audio engine to Android playback for real-time 5/10/15-band EQ\n- Added Preamp, Smart Auto-Headroom, Lookahead Limiter, and full EQ/AutoEq persistence\n- Upgraded AutoEq with true parametric curves, live preview, and fixed duplicate selection\n- Added Spatial Audio & 8D Orbit mode (Wide Stage, Concert Hall, 8D Orbit)\n- Added Lo-Fi Tape & Vinyl mode (Chill Vinyl, Cassette Tape, Bedroom Radio)\n- Fixed Headphone Comfort crossfeed balance, Tube Warmth clarity, and adaptive Loudness Normalization\n- Enabled equalizer for iOS and macOS\n- Added Cross-Device Handoff (Phone \u2194 Desktop) over local Wi-Fi with mDNS discovery, Send/Pull transfer, local audio streaming, optional EQ/DSP sync, live Remote Control, Home idle Pull banner, QR Quick Pair, cross-device Play on Device / Play Next / Add to Queue, and Undo toast\n- Added AirDrop-style Handoff security protections: interactive approval prompts, cryptographic QR pairing tokens, same-account auto-trust, Ask Everyone / Trusted Only / Off visibility modes, and device Trust/Block management\n- Unified Cast and Handoff into a 2-tab device switcher sheet in Now Playing\n- Fixed protocol-relative YouTube artwork URLs and fallback loading for missing hq720/maxresdefault thumbnails\n- Added battery-optimal audio-reactive Now Playing Edge Visualizer powered by a lock-free C++ 4-band DSP analyzer (Android, iOS, and macOS), with album-palette color matching, 4 selectable edge styles (Wave Peaks, Aurora Silk, Spiky Pulse, Full Perimeter), and Settings toggle\n- Hardened Offline Mode end-to-end: fixed infinite skip loops on unplayable queue tracks, enabled imported local device music in Offline Mode, enforced local-first stream resolution, gated recommendations/prefetch/downloads when offline, and prevented UI desync on unavailable tracks",
   "platforms": {
     "android": {
-      "downloadUrl": "https://github.com/mgarg123/dhunik-releases/raw/main/releases/dhunik-v2.5.6.apk",
-      "size": 23726539
+      "downloadUrl": "https://github.com/mgarg123/dhunik-releases/raw/main/releases/dhunik-v3.0.0.apk",
+      "size": 26807704
     },
     "macos": {
-      "downloadUrl": "https://github.com/mgarg123/dhunik-releases/raw/main/releases/dhunik-macos-v2.5.6.dmg",
-      "size": 27818097
+      "downloadUrl": "https://github.com/mgarg123/dhunik-releases/raw/main/releases/dhunik-macos-v3.0.0.dmg",
+      "size": 30062996
     },
     "ios": {
-      "downloadUrl": "https://github.com/mgarg123/dhunik-releases/releases/download/v2.5.6/dhunik-ios-v2.5.6.ipa",
-      "size": 13864023
+      "downloadUrl": "https://github.com/mgarg123/dhunik-releases/releases/download/v3.0.0/dhunik-ios-v3.0.0.ipa",
+      "size": 15478428
     }
   }
 }
