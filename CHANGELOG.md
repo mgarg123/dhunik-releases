@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [unreleased]
 
+## [3.1.0] - 2026-12-27
+### Added & Improved
+- Added **Share Story Clip** (zero extra dependencies) accessible from the song context menu and lyrics view to create and share **Full HD `1080×1920` @ 30fps** MP4 clips (`8 Mbps` H.264 / `192 kbps` AAC) and high-res PNG lyric cards for Instagram Stories/Reels and WhatsApp Status
+- Built native hardware-accelerated exporters on **Android** (`MediaExtractor`/`MediaCodec`/`MediaMuxer` + C++20 `StoryClipDsp` 512-point radix-2 FFT spectrum, Best Hook detection, and cosine fade-in/out + soft limiter) and **iOS** (`AVAssetReader`/`AVAssetWriter` + `CoreGraphics`)
+- Added **5 customizable templates** (Aurora Glass, Midnight Vinyl, Editorial, Neon Pulse, Polaroid) with album-palette theming, template-matched Dhunik logo branding in IG/WhatsApp safe zones, and a subtle `1.1s` closing brand card on MP4 exports
+- Added **5 audio-reactive visualizer styles** (Bars, Halo, Mirror, Ribbon, Edge Glow, plus Off) and **5 progress bar styles** (Border, Bottom, Story Top, Scrubber, plus Off)
+- Added **15s / 20s / 30s / 45s / 60s** duration presets, a precision **96-bar relative-drag waveform trimmer** with grip handles, live playhead, time ruler, `-5s/-1s/+1s/+5s` nudge buttons, synced lyric readout, and **Best Hook** auto-jump
+- Added an **Include lyrics** toggle (pick up to 4 lines or Auto synced), instant **fullscreen Live Preview** with IG/WhatsApp safe-zone overlay and live style switchers, a **rendered final Preview screen** before sharing (`video_player`), and authentic vector Instagram & WhatsApp share actions with `share_plus` fallback
+- Optimized clip audio fetching (cache-first lookup, `PlayerService` live URL reuse, `96kbps` compact Saavn fetches, 4-chunk parallel `Range` downloads for throttled streams, in-flight deduplication) and smoothed sheet transitions, scrolling, and audio-locked play/pause/loop synchronization
+- Fixed party room bugs
+- Introducing cloud based realtime handoff between devices.
+
 ## [3.0.0] - 2026-12-18
 ### Added & Improved
 - Added **On Repeat** ("Most played") homepage section for quick access to frequently listened songs, backed by `OnRepeatService` play-count tracking and mood filtering

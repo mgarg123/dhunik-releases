@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "3.1.0",
+      "downloadUrl": "https://github.com/mgarg123/dhunik-releases/raw/main/releases/dhunik-v3.1.0.apk",
+      "changelog": "### Added & Improved\n- Added **Share Story Clip** (zero extra dependencies) accessible from the song context menu and lyrics view to create and share **Full HD `1080\u00d71920` @ 30fps** MP4 clips (`8 Mbps` H.264 / `192 kbps` AAC) and high-res PNG lyric cards for Instagram Stories/Reels and WhatsApp Status\n- Built native hardware-accelerated exporters on **Android** (`MediaExtractor`/`MediaCodec`/`MediaMuxer` + C++20 `StoryClipDsp` 512-point radix-2 FFT spectrum, Best Hook detection, and cosine fade-in/out + soft limiter) and **iOS** (`AVAssetReader`/`AVAssetWriter` + `CoreGraphics`)\n- Added **5 customizable templates** (Aurora Glass, Midnight Vinyl, Editorial, Neon Pulse, Polaroid) with album-palette theming, template-matched Dhunik logo branding in IG/WhatsApp safe zones, and a subtle `1.1s` closing brand card on MP4 exports\n- Added **5 audio-reactive visualizer styles** (Bars, Halo, Mirror, Ribbon, Edge Glow, plus Off) and **5 progress bar styles** (Border, Bottom, Story Top, Scrubber, plus Off)\n- Added **15s / 20s / 30s / 45s / 60s** duration presets, a precision **96-bar relative-drag waveform trimmer** with grip handles, live playhead, time ruler, `-5s/-1s/+1s/+5s` nudge buttons, synced lyric readout, and **Best Hook** auto-jump\n- Added an **Include lyrics** toggle (pick up to 4 lines or Auto synced), instant **fullscreen Live Preview** with IG/WhatsApp safe-zone overlay and live style switchers, a **rendered final Preview screen** before sharing (`video_player`), and authentic vector Instagram & WhatsApp share actions with `share_plus` fallback\n- Optimized clip audio fetching (cache-first lookup, `PlayerService` live URL reuse, `96kbps` compact Saavn fetches, 4-chunk parallel `Range` downloads for throttled streams, in-flight deduplication) and smoothed sheet transitions, scrolling, and audio-locked play/pause/loop synchronization\n- Fixed party room bugs\n- Introducing cloud based realtime handoff between devices.",
+      "releaseDate": "2026-12-27T16:22:01Z",
+      "apkSize": 27508222,
+      "platforms": {
+        "android": {
+          "downloadUrl": "https://github.com/mgarg123/dhunik-releases/raw/main/releases/dhunik-v3.1.0.apk",
+          "size": 27508222
+        },
+        "macos": {
+          "downloadUrl": "https://github.com/mgarg123/dhunik-releases/raw/main/releases/dhunik-macos-v3.1.0.dmg",
+          "size": 30957390
+        },
+        "ios": {
+          "downloadUrl": "https://github.com/mgarg123/dhunik-releases/releases/download/v3.1.0/dhunik-ios-v3.1.0.ipa",
+          "size": 16231701
+        }
+      }
+    },
+    {
       "version": "3.0.0",
       "downloadUrl": "https://github.com/mgarg123/dhunik-releases/raw/main/releases/dhunik-v3.0.0.apk",
       "changelog": "### Added & Improved\n- Added **On Repeat** (\"Most played\") homepage section for quick access to frequently listened songs, backed by `OnRepeatService` play-count tracking and mood filtering\n- Fixed blurry and broken artist images in onboarding and Home fallback avatars\n- Fixed artist profile loading for YouTube and name-based artist links\n- Added persistent playback queue and resume position across app restarts\n- Added playback speed control (0.5x\u20132.0x) in Now Playing\n- Optimized Account page\n- Connected native C++ 64-bit DSP audio engine to Android playback for real-time 5/10/15-band EQ\n- Added Preamp, Smart Auto-Headroom, Lookahead Limiter, and full EQ/AutoEq persistence\n- Upgraded AutoEq with true parametric curves, live preview, and fixed duplicate selection\n- Added Spatial Audio & 8D Orbit mode (Wide Stage, Concert Hall, 8D Orbit)\n- Added Lo-Fi Tape & Vinyl mode (Chill Vinyl, Cassette Tape, Bedroom Radio)\n- Fixed Headphone Comfort crossfeed balance, Tube Warmth clarity, and adaptive Loudness Normalization\n- Enabled equalizer for iOS and macOS\n- Added Cross-Device Handoff (Phone \u2194 Desktop) over local Wi-Fi with mDNS discovery, Send/Pull transfer, local audio streaming, optional EQ/DSP sync, live Remote Control, Home idle Pull banner, QR Quick Pair, cross-device Play on Device / Play Next / Add to Queue, and Undo toast\n- Added AirDrop-style Handoff security protections: interactive approval prompts, cryptographic QR pairing tokens, same-account auto-trust, Ask Everyone / Trusted Only / Off visibility modes, and device Trust/Block management\n- Unified Cast and Handoff into a 2-tab device switcher sheet in Now Playing\n- Fixed protocol-relative YouTube artwork URLs and fallback loading for missing hq720/maxresdefault thumbnails\n- Added battery-optimal audio-reactive Now Playing Edge Visualizer powered by a lock-free C++ 4-band DSP analyzer (Android, iOS, and macOS), with album-palette color matching, 4 selectable edge styles (Wave Peaks, Aurora Silk, Spiky Pulse, Full Perimeter), and Settings toggle\n- Hardened Offline Mode end-to-end: fixed infinite skip loops on unplayable queue tracks, enabled imported local device music in Offline Mode, enforced local-first stream resolution, gated recommendations/prefetch/downloads when offline, and prevented UI desync on unavailable tracks",
